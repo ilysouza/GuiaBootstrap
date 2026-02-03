@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Guia Bootstrap</title>
+</head>
+
+<body class="bg-light">
+
+    <header class="bg-primary text-white py-5 mb-4 text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Guia de Bootstrap</h1>
+            <p class="lead">Exemplos para usar</p>
+            <span class="badge bg-warning text-dark fs-6">Versão 5.3.2</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="mb-5">
+            <h2 class="mb-3 border-start border-primary ps-2">
+                <i class="bi bi-lightning-charge-fill"></i> O que é o Bootstrap?
+            </h2>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <p>
+                        Bootstrap é uma biblioteca com componentes prontos responsivos e modernos.
+                        Ele facilita a criação de interfaces profissionais com pouco código.
+                    </p>
+
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png"
+                        class="img-fluid mb-3">
+
+                    <p><strong>Inclua em seu projeto:</strong></p>
+
+                    <p><strong>Bootstrap CSS - Estilos prontos</strong><br>
+                        Controla cores, layout, tipografia, tamanhos e componentes visuais.
+                    </p>
+
+                    <pre class="bg-light p-3 border rounded">
+&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+                    </pre>
+
+                    <p><strong>Bootstrap JS - Funcionalidades interativas</strong>
+                        Necessário para navbar mobile, modais, dropdowns, carrossel, e qualquer recurso dinâmico.
+                    </p>
+
+                    <pre class="bg-light p-3 border rounded">
+&lt;link href="https://cnd.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+                    </pre>
+
+                    <p><strong>Bootstrap Icons - Ícones Prontos</strong><br>
+                        Biblioteca com centenas de ícones modernos.
+                    </p>
+
+                    <pre class="bg-light p-3 border rounded">
+&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" link rel="stylesheet"&gt;
+                    </pre>
+
+                    <p class="mb-3">
+                        Com isso, você já pode usar todos os componentes do bootstrap.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-3 border-start border-primary ps-2">
+                <i class="bi-layout-text-window-reverse"></i>
+                Estrutura da Página
+            </h2>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4><i class="bi bi-box"></i>
+                                Organizando a Página (containers)
+                            </h4>
+                            <p>
+                                <strong>O que é?</strong><br>
+                                O container é a caixa principal da página. É onde todo o conteúdo fica organizado.
+                            </p>
+
+                            <p>
+                                <strong>Para que serve?</strong><br>
+                                Ele centraliza e limita a largura do conteúdo, deixando a interface mais limpa e
+                                profissional.
+                            </p>
+
+                            <p>Exemplo Visual:</p>
+                            <div class="container bg-primary text-white p-3 mb-2">
+                                Container padrão
+                            </div>
+                            <div class="container-fluid bg-secondary text-white p-3">
+                                Container Full(100% de largura)
+                            </div>
+
+                            <pre class="bg-light p-3 border-rounded mt-3">
+&lt;div class="container"&gt;Conteúdo&lt;div&gt;
+&lt;div class="container-fluid"&gt;Tela Inteira&lt;div&gt;
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4><i class="bi bi-grid"></i>
+                                Criando layouts responsivos (Grid)
+                            </h4>
+
+                            <p>
+                                <strong>O que é?</strong><br>
+                                O sistema de Grid divide a página em linhas e colunas.
+                            </p>
+
+                            <p>
+                                <strong>Para que serve?</strong><br>
+                                Permite criar layouts que se adaptam a qualquer tela.
+                            </p>
+
+                            <p>Exemplo Visual:</p>
+
+                            <div class="row text-center">
+                                <div class="col-6 bg-warning p-2">col-6</div>
+                                <div class="col-6 bg-info p-2">col-6</div>
+                            </div>
+
+                            <pre class="bg-light p-3 border-rounded mt-3">
+&lt;div class="row"&gt;
+    &lt;div class="col-6"&gt;A&lt;/div&gt;
+    &lt;div class="col-6"&gt;B&lt;/div&gt;
+&lt;/div&gt;
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-3 border-start border-primary ps-2">
+                <i class="bi bi-arrows-move"></i> Margin e Padding no Bootstrap
+            </h2>
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <p>
+                        <strong>Margin (m)</strong> controla o espaço externo do elemento. <br>
+                        <strong>Padding (p)</strong> controla o espaço interno.
+                    </p>
+
+                    <p>Ambos seguem a mesma estrutura:</p>
+
+                    <pre class="bg-light p-3 border rounded">
+        m{lado}-{tamanho}
+        p{lado}-tamanho
+                    </pre>
+
+                    <h5 class="mt-3">Lados possíveis</h5>
+
+                    <table class="table table-bordered text-center">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Letras</th>
+                                <th>Significados</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>t</td>
+                                <td>top (cima)</td>
+                            </tr>
+                            <tr>
+                                <td>b</td>
+                                <td>bottom(baixo)</td>
+                            </tr>
+                            <tr>
+                                <td>s</td>
+                                <td>start (esquerda)</td>
+                            </tr>
+                            <tr>
+                                <td>e</td>
+                                <td>end (direita)</td>
+                            </tr>
+                            <tr>
+                                <td>x</td>
+                                <td>esquerda e direita</td>
+                            </tr>
+                            <tr>
+                                <td>y</td>
+                                <td>cima e baixo</td>
+                            </tr>
+                            <tr>
+                                <td>(vazio)</td>
+                                <td>todos os lados</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h5 class="mt-4">Exemplos Visuais</h5>
+
+                    <p class="fw-bold">Margin</p>
+                    <div class="bg-primary text-white mb-2"> Elemento sem Margin</div>
+                    <div class="bg-success text-white p-2 mt-3">Elemento com mt-3</div>
+
+                    <p class="fw-bold mt-4">Padding</p>
+                    <div class="bg-warning mb-2">Sem Padding</div>
+                    <div class="bg-warning p-4 mb-3">Com p-4</div>
+
+                    <h5 class="mt-4">Exemplos Úteis</h5>
+
+                    <pre>
+mx-auto - centraliza
+px-3    - padding lateral
+py-4    - padding vertical
+                    </pre>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="mb-3 border-start border-primary ps-2">
+                <i class="bi bi-brush-fill"></i>Conteúdo e Estilo
+            </h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4><i class="bi bi-fonts"></i>Textos e Títulos</h4>
+                            <h5 class="text-center">Título Centralizado</h5>
+                            <p class="lead">Este é um texto com destaque (lead)</p>
+                            <p class="text-muted">Este é um texto suave (muted)</p>
+
+                            <pre class="bg-light p-3 border rounded">
+&lt;h1 class="text-center"&gt;Título&lt;/h1&gt;
+&lt;p class="lead"&gt;Texto Destacado&lt;/p&gt;
+&lt;p class="text-muted"&gt;Texto Suave&lt;/p&gt;
+                        </pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4><i class="bi bi-hand-index"></i> Botões</h4>
+
+                            <button class="btn btn-primary me-2">Salvar</button>
+                            <button class="btn btn-danger btn-sm">Excluir</button>
+
+                            <pre class="bg-light p-3 border rounded mt-3">
+&lt;button class="btn btn-primary me-2"&gt;Salvar&lt;/button&gt;
+&lt;button class="btn btn-danger btn-sm"&gt;Excluir&lt;/button&gt;
+                        </pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4><i class="bi bi-bell-fill"></i> Alertas</h4>
+
+                            <div class="alert alert-success">Tudo Certo</div>
+
+                            <pre class="bg-light p-3 border-rounded">
+&lt;div class="alert alert-success"&gt;Sucesso!&lt;/div&gt;
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+
+        </section>
+
+    </div>
+
+    <footer class="text-center py-3 text-white fw-bold bg-primary border-top">
+        Guia do Bootstrap
+    </footer>
+
+    <script src="https://cnd.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
